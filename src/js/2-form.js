@@ -19,7 +19,7 @@ form.addEventListener('input', event => {
   localStorage.setItem('feedback-form-state', JSON.stringify(formState));
 });
 
-form.addEventListener('submit', () => {
+form.addEventListener('submit', event => {
   event.preventDefault();
   if (
     !formState.email ||
